@@ -9,15 +9,15 @@
     },
     {
       "date": "2026-12-08",
-      "max": 5,
+      "max": 6,
       "min": -3,
       "symbol": "clearsky"
     },
     {
       "date": "2026-12-09",
-      "max": 11,
+      "max": 12,
       "min": -2,
-      "symbol": "fair"
+      "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-10",
