@@ -3,56 +3,56 @@
   "days": [
     {
       "date": "2026-12-08",
-      "max": 6,
-      "min": -3,
+      "max": 5,
+      "min": -2,
       "symbol": "clearsky"
     },
     {
       "date": "2026-12-09",
-      "max": 11,
+      "max": 12,
       "min": -2,
-      "symbol": "partlycloudy"
-    },
-    {
-      "date": "2026-12-10",
-      "max": 8,
-      "min": 1,
-      "symbol": "partlycloudy"
-    },
-    {
-      "date": "2026-12-11",
-      "max": 10,
-      "min": 0,
       "symbol": "fair"
     },
     {
-      "date": "2026-12-12",
-      "max": 9,
-      "min": 1,
+      "date": "2026-12-10",
+      "max": 10,
+      "min": 0,
       "symbol": "cloudy"
+    },
+    {
+      "date": "2026-12-11",
+      "max": 9,
+      "min": 0,
+      "symbol": "cloudy"
+    },
+    {
+      "date": "2026-12-12",
+      "max": 12,
+      "min": 4,
+      "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-13",
       "max": 9,
-      "min": -2,
+      "min": -1,
       "symbol": "clearsky"
     },
     {
       "date": "2026-12-14",
       "max": 8,
-      "min": -2,
+      "min": -1,
       "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-15",
       "max": 8,
       "min": 3,
-      "symbol": "rain"
+      "symbol": "heavyrain"
     },
     {
       "date": "2026-12-16",
-      "max": 6,
-      "min": -2,
+      "max": 7,
+      "min": 2,
       "symbol": "cloudy"
     }
   ]
