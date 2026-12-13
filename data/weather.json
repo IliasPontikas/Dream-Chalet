@@ -2,14 +2,8 @@
   "source": "MET Norway",
   "days": [
     {
-      "date": "2026-12-12",
-      "max": 4,
-      "min": 0,
-      "symbol": "fair"
-    },
-    {
       "date": "2026-12-13",
-      "max": 9,
+      "max": 10,
       "min": 0,
       "symbol": "clearsky"
     },
@@ -22,7 +16,7 @@
     {
       "date": "2026-12-15",
       "max": 11,
-      "min": -1,
+      "min": 0,
       "symbol": "fair"
     },
     {
@@ -45,15 +39,21 @@
     },
     {
       "date": "2026-12-19",
-      "max": 10,
-      "min": 2,
-      "symbol": "cloudy"
+      "max": 8,
+      "min": 6,
+      "symbol": "lightrain"
     },
     {
       "date": "2026-12-20",
-      "max": 9,
-      "min": 5,
-      "symbol": "rain"
+      "max": 13,
+      "min": 7,
+      "symbol": "partlycloudy"
+    },
+    {
+      "date": "2026-12-21",
+      "max": 15,
+      "min": 9,
+      "symbol": "lightrainshowers"
     }
   ]
 }
