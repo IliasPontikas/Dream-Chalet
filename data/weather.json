@@ -3,9 +3,9 @@
   "days": [
     {
       "date": "2026-12-19",
-      "max": 8,
+      "max": 5,
       "min": 4,
-      "symbol": "cloudy"
+      "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-20",
@@ -15,45 +15,45 @@
     },
     {
       "date": "2026-12-21",
-      "max": 10,
+      "max": 9,
       "min": 5,
       "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-22",
-      "max": 13,
+      "max": 12,
       "min": 4,
-      "symbol": "cloudy"
+      "symbol": "lightrainshowers"
     },
     {
       "date": "2026-12-23",
-      "max": 13,
+      "max": 10,
       "min": 4,
       "symbol": "cloudy"
     },
     {
       "date": "2026-12-24",
       "max": 9,
-      "min": 5,
+      "min": 6,
       "symbol": "lightrain"
     },
     {
       "date": "2026-12-25",
-      "max": 12,
+      "max": 14,
       "min": 3,
       "symbol": "fair"
     },
     {
       "date": "2026-12-26",
-      "max": 7,
-      "min": 4,
-      "symbol": "lightrain"
+      "max": 10,
+      "min": 1,
+      "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-27",
-      "max": 6,
-      "min": 5,
-      "symbol": "heavyrain"
+      "max": 8,
+      "min": -1,
+      "symbol": "fair"
     }
   ]
 }
