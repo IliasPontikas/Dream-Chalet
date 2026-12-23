@@ -4,13 +4,13 @@
     {
       "date": "2026-12-23",
       "max": 9,
-      "min": 5,
+      "min": 7,
       "symbol": "rain"
     },
     {
       "date": "2026-12-24",
-      "max": 11,
-      "min": 4,
+      "max": 10,
+      "min": 3,
       "symbol": "cloudy"
     },
     {
