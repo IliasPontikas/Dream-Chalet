@@ -4,20 +4,20 @@
     {
       "date": "2026-12-24",
       "max": 10,
-      "min": 2,
-      "symbol": "lightrain"
+      "min": 3,
+      "symbol": "cloudy"
     },
     {
       "date": "2026-12-25",
-      "max": 11,
+      "max": 12,
       "min": 2,
       "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-26",
       "max": 12,
-      "min": 4,
-      "symbol": "cloudy"
+      "min": 5,
+      "symbol": "partlycloudy"
     },
     {
       "date": "2026-12-27",
