@@ -4,7 +4,7 @@
     {
       "date": "2027-01-01",
       "max": 13,
-      "min": 6,
+      "min": 7,
       "symbol": "cloudy"
     },
     {
@@ -15,9 +15,9 @@
     },
     {
       "date": "2027-01-03",
-      "max": 14,
+      "max": 13,
       "min": 8,
-      "symbol": "cloudy"
+      "symbol": "lightrain"
     },
     {
       "date": "2027-01-04",
