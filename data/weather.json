@@ -3,9 +3,9 @@
   "days": [
     {
       "date": "2027-01-01",
-      "max": 13,
-      "min": 7,
-      "symbol": "cloudy"
+      "max": 10,
+      "min": 8,
+      "symbol": "lightrainshowers"
     },
     {
       "date": "2027-01-02",
@@ -15,21 +15,21 @@
     },
     {
       "date": "2027-01-03",
-      "max": 13,
+      "max": 12,
       "min": 8,
-      "symbol": "lightrain"
+      "symbol": "rain"
     },
     {
       "date": "2027-01-04",
-      "max": 13,
-      "min": 3,
-      "symbol": "lightrain"
+      "max": 12,
+      "min": 4,
+      "symbol": "lightrainshowers"
     },
     {
       "date": "2027-01-05",
-      "max": 9,
-      "min": 1,
-      "symbol": "lightsleet"
+      "max": 10,
+      "min": 2,
+      "symbol": "cloudy"
     },
     {
       "date": "2027-01-06",
@@ -39,21 +39,21 @@
     },
     {
       "date": "2027-01-07",
-      "max": 11,
+      "max": 10,
       "min": 0,
-      "symbol": "fair"
+      "symbol": "clearsky"
     },
     {
       "date": "2027-01-08",
-      "max": 11,
+      "max": 13,
       "min": 1,
       "symbol": "partlycloudy"
     },
     {
       "date": "2027-01-09",
-      "max": 12,
-      "min": 4,
-      "symbol": "partlycloudy"
+      "max": 16,
+      "min": 0,
+      "symbol": "rain"
     }
   ]
 }
