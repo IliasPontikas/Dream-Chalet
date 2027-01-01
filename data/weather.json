@@ -2,16 +2,10 @@
   "source": "MET Norway",
   "days": [
     {
-      "date": "2027-01-01",
-      "max": 10,
-      "min": 8,
-      "symbol": "lightrainshowers"
-    },
-    {
       "date": "2027-01-02",
-      "max": 15,
+      "max": 14,
       "min": 7,
-      "symbol": "fair"
+      "symbol": "partlycloudy"
     },
     {
       "date": "2027-01-03",
@@ -22,38 +16,44 @@
     {
       "date": "2027-01-04",
       "max": 12,
-      "min": 4,
-      "symbol": "lightrainshowers"
+      "min": 2,
+      "symbol": "rainshowers"
     },
     {
       "date": "2027-01-05",
-      "max": 10,
-      "min": 2,
+      "max": 8,
+      "min": 0,
       "symbol": "cloudy"
     },
     {
       "date": "2027-01-06",
       "max": 10,
       "min": 1,
-      "symbol": "clearsky"
+      "symbol": "cloudy"
     },
     {
       "date": "2027-01-07",
-      "max": 10,
+      "max": 11,
       "min": 0,
       "symbol": "clearsky"
     },
     {
       "date": "2027-01-08",
-      "max": 13,
-      "min": 1,
+      "max": 9,
+      "min": 0,
       "symbol": "partlycloudy"
     },
     {
       "date": "2027-01-09",
-      "max": 16,
-      "min": 0,
-      "symbol": "rain"
+      "max": 14,
+      "min": 5,
+      "symbol": "fair"
+    },
+    {
+      "date": "2027-01-10",
+      "max": 6,
+      "min": -2,
+      "symbol": "cloudy"
     }
   ]
 }
