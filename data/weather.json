@@ -3,21 +3,21 @@
   "days": [
     {
       "date": "2027-01-02",
-      "max": 14,
-      "min": 7,
-      "symbol": "partlycloudy"
+      "max": 15,
+      "min": 8,
+      "symbol": "fair"
     },
     {
       "date": "2027-01-03",
-      "max": 12,
+      "max": 13,
       "min": 8,
-      "symbol": "rain"
+      "symbol": "lightrain"
     },
     {
       "date": "2027-01-04",
       "max": 12,
       "min": 2,
-      "symbol": "rainshowers"
+      "symbol": "partlycloudy"
     },
     {
       "date": "2027-01-05",
